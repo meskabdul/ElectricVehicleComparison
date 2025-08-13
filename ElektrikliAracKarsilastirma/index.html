@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektrikli Araç Bilgilendirme ve Karşılaştırma Platformu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Elektrikli Araç Bilgilendirme ve Karşılaştırma Platformu</h1>
+            <nav>
+                <ul>
+                    <li><a href="#hakkinda">Hakkında</a></li>
+                    <li><a href="#modeller">Modeller</a></li>
+                    <li><a href="#karsilastirma">Karşılaştırma</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hakkında Bölümü -->
+    <section id="hakkinda" class="section">
+        <div class="container">
+            <h2>Elektrikli Araçlar Hakkında</h2>
+            <p>Elektrikli araçlar, çevre dostu ve ekonomik çözümler sunan modern ulaşım araçlarıdır. Bu platformda elektrikli araçların özelliklerini, avantajlarını ve farklı modelleri inceleyebilirsiniz.</p>
+        </div>
+    </section>
+
+    <!-- Modeller Bölümü -->
+    <section id="modeller" class="section">
+        <div class="container">
+            <h2>Popüler Elektrikli Araç Modelleri</h2>
+            <div class="model-list">
+                <div class="model-card">
+                    <img src="images/tesla.png" alt="tesla">
+                    <h3>Tesla Model 3</h3>
+                    <p>Meniz: 500 km | Güç: 340 HP | Fiyat: $45,000</p>
+                </div>
+                <div class="model-card">
+                    <img src="images/nisan.png" alt="nissan">
+                    <h3>Nissan Leaf</h3>
+                    <p>Meniz: 270 km | Güç: 150 HP | Fiyat: $32,000</p>
+                </div>
+                <div class="model-card">
+                    <img src="images/bmwi3.png" alt="bmwi3">
+                    <h3>BMW i3</h3>
+                    <p>Meniz: 310 km | Güç: 170 HP | Fiyat: $42,000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Karşılaştırma Bölümü -->
+    <section id="karsilastirma" class="section">
+        <div class="container">
+            <h2>Araç Karşılaştırma</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Model</th>
+                        <th>Meniz (km)</th>
+                        <th>Güç (HP)</th>
+                        <th>Fiyat ($)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tesla Model 3</td>
+                        <td>500</td>
+                        <td>340</td>
+                        <td>45,000</td>
+                    </tr>
+                    <tr>
+                        <td>Nissan Leaf</td>
+                        <td>270</td>
+                        <td>150</td>
+                        <td>32,000</td>
+                    </tr>
+                    <tr>
+                        <td>BMW i3</td>
+                        <td>310</td>
+                        <td>170</td>
+                        <td>42,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim" class="section">
+        <div class="container">
+            <h2>İletişim</h2>
+            <p>Elektrikli araçlar hakkında daha fazla bilgi almak veya sorularınızı iletmek için bizimle iletişime geçin.</p>
+            <form>
+                <label for="name">Adınız:</label>
+                <input type="text" id="name" name="name" placeholder="Adınızı giriniz" required>
+
+                <label for="email">Email Adresiniz:</label>
+                <input type="email" id="email" name="email" placeholder="Email adresinizi giriniz" required>
+
+                <label for="message">Mesajınız:</label>
+                <textarea id="message" name="message" placeholder="Mesajınızı yazın" required></textarea>
+
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Elektrikli Araç Bilgilendirme ve Karşılaştırma Platformu. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
